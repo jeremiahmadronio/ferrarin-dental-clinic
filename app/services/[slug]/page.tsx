@@ -20,10 +20,9 @@ export async function generateMetadata({
   const { slug } = await params;
   const service = getServiceBySlug(slug);
   if (!service) {
-    return { title: "Service Not Found | Ferraren Dental Clinic" };
+    return {};
   }
   return {
-    title: `${service.title} | Ferraren Dental Clinic`,
     description: service.heroDescription,
   };
 }

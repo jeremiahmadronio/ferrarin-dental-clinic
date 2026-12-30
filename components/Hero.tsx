@@ -9,8 +9,8 @@ const infoItems = [
   {
     icon: Phone,
     label: "Call us",
-    value: "(02) 8833 8627",
-    href: "tel:+63288338627",
+    value: "0977 292 2003",
+    href: "tel:+639772922003",
   },
 ];
 
@@ -37,27 +37,27 @@ export default function Hero() {
         <div className="relative mx-auto flex w-full max-w-[1440px] flex-col px-6 pt-8 sm:px-10 lg:h-[470px] lg:justify-center lg:px-16 lg:pt-0 xl:h-[500px]">
           {/* Text column */}
           <div className="relative z-10 lg:w-[40%]">
-            <p className="flex items-center gap-3 text-[13px] font-semibold tracking-[0.08em] text-[#1d6f42] uppercase">
-              <span aria-hidden="true" className="h-px w-8 bg-[#1d6f42]" />
+            <p className="flex items-center gap-2.5 text-[11.5px] font-semibold tracking-[0.08em] text-[#1d6f42] uppercase sm:gap-3 sm:text-[13px]">
+              <span aria-hidden="true" className="h-px w-6 bg-[#1d6f42] sm:w-8" />
               Dental Clinic in Makati &amp; BGC
             </p>
 
-            <h1 className="mt-5 text-[38px] leading-[1.1] font-extrabold tracking-[-0.025em] text-[#14171a] sm:text-[46px] xl:text-[52px]">
+            <h1 className="mt-3.5 text-[34px] leading-[1.1] font-extrabold tracking-[-0.025em] text-[#14171a] sm:mt-5 sm:text-[46px] xl:text-[52px]">
               We take your <span className="text-[#1d6f42]">smile</span>
               <br className="hidden sm:block" /> to heart.
             </h1>
 
-            <p className="mt-5 max-w-[580px] text-[16px] leading-[1.75] text-zinc-600 sm:text-[17px]">
+            <p className="mt-4 max-w-[580px] text-[15px] leading-[1.65] text-zinc-600 sm:mt-5 sm:text-[17px] sm:leading-[1.75]">
               Painless, gentle dental care across Makati and BGC, led by Dr.
               Donna Harder-Ferraren with over 25 years of trusted expertise.
               From routine cleanings to complete smile makeovers, our team
               treats every patient like family.
             </p>
 
-            <div className="mt-8">
+            <div className="mt-6 sm:mt-8">
               <Link
                 href="#book"
-                className="group inline-flex items-center gap-2.5 rounded-lg bg-[#1d6f42] px-6 py-3.5 text-[15px] font-semibold text-white transition-colors hover:bg-[#165934]"
+                className="group inline-flex w-full items-center justify-center gap-2.5 rounded-lg bg-[#1d6f42] px-6 py-3.5 text-[15px] font-semibold text-white transition-colors hover:bg-[#165934] sm:w-auto"
               >
                 Book an Appointment
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
@@ -65,8 +65,8 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Mobile / tablet photo */}
-          <div className="mt-10 flex justify-center lg:hidden">
+          {/* Mobile / tablet photo — full-bleed edge-to-edge */}
+          <div className="-mx-6 mt-8 flex justify-center sm:-mx-10 lg:hidden">
             <Image
               src="/images/hero-team.png"
               alt="Dr. Donna Harder-Ferraren and the Ferraren Dental Clinic team"
@@ -100,7 +100,7 @@ export default function Hero() {
                 </span>
               </>
             );
-            const base = `flex items-start gap-3.5 py-6 lg:px-8 ${
+            const base = `flex items-start gap-3.5 py-4 sm:py-5 lg:px-8 lg:py-6 ${
               i === 0 ? "lg:pl-0" : ""
             } ${
               i > 0 ? "border-t border-white/10 sm:border-t-0 lg:border-l" : ""

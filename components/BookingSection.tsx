@@ -53,7 +53,11 @@ const timeSlots = [
   "Late Afternoon (3:30 PM - 6:00 PM)",
 ];
 
-export default function BookingSection() {
+export default function BookingSection({
+  showHeader = true,
+}: {
+  showHeader?: boolean;
+}) {
   const [selectedId, setSelectedId] = useState<Clinic["id"]>("makati");
   const [name, setName] = useState("");
   const [mobile, setMobile] = useState("");
@@ -86,25 +90,27 @@ export default function BookingSection() {
     >
       <div className="mx-auto w-full max-w-[1440px] px-6 sm:px-10 lg:px-16">
         {/* Section Header */}
-        <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
-          <div className="max-w-[600px]">
-            <p className="flex items-center gap-3 text-[13px] font-semibold tracking-[0.08em] text-[#1d6f42] uppercase">
-              <span aria-hidden="true" className="h-px w-8 bg-[#1d6f42]" />
-              Clinics &amp; Appointments
-            </p>
-            <h2 className="mt-4 text-[32px] leading-[1.15] font-extrabold tracking-[-0.02em] text-[#14171a] sm:text-[40px]">
-              Select from our Clinics and Book an Appointment
-            </h2>
-          </div>
+        {showHeader && (
+          <div className="mb-12 flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+            <div className="max-w-[600px]">
+              <p className="flex items-center gap-3 text-[13px] font-semibold tracking-[0.08em] text-[#1d6f42] uppercase">
+                <span aria-hidden="true" className="h-px w-8 bg-[#1d6f42]" />
+                Clinics &amp; Appointments
+              </p>
+              <h2 className="mt-4 text-[32px] leading-[1.15] font-extrabold tracking-[-0.02em] text-[#14171a] sm:text-[40px]">
+                Select from our Clinics and Book an Appointment
+              </h2>
+            </div>
 
-          <p className="max-w-[440px] text-[15.5px] leading-[1.7] text-zinc-600">
-            We provide the best, affordable, and painless treatment plan for
-            you. Choose your preferred branch below.
-          </p>
-        </div>
+            <p className="max-w-[440px] text-[15.5px] leading-[1.7] text-zinc-600">
+              We provide the best, affordable, and painless treatment plan for
+              you. Choose your preferred branch below.
+            </p>
+          </div>
+        )}
 
         {/* Clinic Selector Cards */}
-        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           {clinics.map((clinic) => {
             const isSelected = clinic.id === selectedId;
             return (

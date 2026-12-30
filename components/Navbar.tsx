@@ -7,10 +7,10 @@ import { Menu, X } from "lucide-react";
 
 const navLinks = [
   { label: "Home", href: "/#home" },
-  { label: "About Us", href: "/#about" },
+  { label: "About Us", href: "/about" },
   { label: "Services", href: "/services" },
-  { label: "Reviews", href: "/#reviews" },
-  { label: "Clinics", href: "/#clinics" },
+  { label: "Reviews", href: "/reviews" },
+  { label: "Contact Us", href: "/contact" },
 ];
 
 export default function Navbar() {
@@ -18,7 +18,15 @@ export default function Navbar() {
   const [activeHash, setActiveHash] = useState("Home");
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-  const activeNav = pathname.startsWith("/services") ? "Services" : activeHash;
+  const activeNav = pathname.startsWith("/about")
+    ? "About Us"
+    : pathname.startsWith("/services")
+      ? "Services"
+      : pathname.startsWith("/reviews")
+        ? "Reviews"
+        : pathname.startsWith("/contact")
+          ? "Contact Us"
+          : activeHash;
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-zinc-200/80 bg-white/95 backdrop-blur-sm">
@@ -108,13 +116,13 @@ export default function Navbar() {
         {/* Right Actions */}
         <div className="hidden items-center gap-6 md:flex">
           <a
-            href="tel:+63288338627"
+            href="tel:+639772922003"
             className="text-[15px] font-medium text-zinc-600 transition-colors hover:text-[#1d6f42]"
           >
-            (02) 8833 8627
+            0977 292 2003
           </a>
           <Link
-            href="/#book"
+            href="/contact#book"
             className="rounded-lg bg-[#1d6f42] px-5 py-2.5 text-[14px] font-semibold text-white transition-colors hover:bg-[#165934]"
           >
             Book Now
@@ -164,13 +172,13 @@ export default function Navbar() {
           </nav>
           <div className="mt-4 flex flex-col gap-3 border-t border-zinc-100 pt-4">
             <a
-              href="tel:+63288338627"
+              href="tel:+639772922003"
               className="px-3 text-[15px] font-medium text-zinc-600"
             >
-              (02) 8833 8627
+              0977 292 2003
             </a>
             <Link
-              href="/#book"
+              href="/contact#book"
               onClick={() => setMobileMenuOpen(false)}
               className="inline-flex items-center justify-center rounded-lg bg-[#1d6f42] px-6 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-[#165934]"
             >

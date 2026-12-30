@@ -56,7 +56,7 @@ export default function About() {
 
           <div className="mt-8">
             <Link
-              href="#book"
+              href="/about"
               className="group inline-flex items-center gap-2.5 rounded-lg bg-[#14432a] px-6 py-3.5 text-[15px] font-semibold text-white transition-colors hover:bg-[#1d6f42]"
             >
               Learn More About Us

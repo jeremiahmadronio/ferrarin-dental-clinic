@@ -4,7 +4,6 @@ import ServicesCatalog from "@/components/ServicesCatalog";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Services | Ferraren Dental Clinic",
   description:
     "Explore our dental treatments in Makati and BGC including Braces, Zoom Teeth Whitening, Implants, Veneers, Crowns, and Preventive Care.",
 };

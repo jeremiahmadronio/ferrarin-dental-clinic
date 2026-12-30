@@ -3,10 +3,10 @@ import { ArrowUp } from "lucide-react";
 
 const navLinks = [
   { label: "Home", href: "/#home" },
-  { label: "About Us", href: "/#about" },
+  { label: "About Us", href: "/about" },
   { label: "Services", href: "/services" },
-  { label: "Reviews", href: "/#reviews" },
-  { label: "Clinics", href: "/#clinics" },
+  { label: "Reviews", href: "/reviews" },
+  { label: "Contact Us", href: "/contact" },
 ];
 
 export default function Footer() {
@@ -181,8 +181,7 @@ export default function Footer() {
         {/* Bottom Copyright & Back to Top */}
         <div className="flex flex-col items-center justify-between gap-4 border-t border-white/15 py-6 text-[13.5px] text-white/65 sm:flex-row">
           <p>
-            &copy; {new Date().getFullYear()} Ferraren Dental Clinic. All rights
-            reserved.
+            &copy; 2026 Ferraren Dental Clinic. All rights reserved.
           </p>
           <a
             href="#home"

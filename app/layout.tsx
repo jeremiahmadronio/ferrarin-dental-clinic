@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Ferraren Dental Clinic | Trusted Dental Care in Makati & BGC",
+  title: "Ferraren Dental Clinic",
   description:
     "Painless, gentle dental care across Makati and BGC, led by Dr. Donna Harder-Ferraren with over 25 years of trusted expertise.",
 };
